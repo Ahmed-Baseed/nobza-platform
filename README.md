@@ -19,7 +19,7 @@
 
 ```bash
 git clone https://github.com/username/nabtha-platform.git
-cd nabtha-platform
+cd nobza-platform
 cp .env.example .env
 composer install
 php artisan key:generate
